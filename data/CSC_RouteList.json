@@ -1630,16 +1630,6 @@
 	"BOROUGH": "Manhattan"
  },
  {
-	"BIN": "1011195",
-	"Address": "215 WEST   10 STREET",
-	"CD": "102",
-	"BLOCK": "00620",
-	"LOT": "00041",
-	"LAT": 40.73421,
-	"LONG": -74.00445,
-	"BOROUGH": "Manhattan"
- },
- {
 	"BIN": "1011268",
 	"Address": "61 CHARLES STREET",
 	"CD": "102",
@@ -4600,16 +4590,6 @@
 	"BOROUGH": "Manhattan"
  },
  {
-	"BIN": "1033222",
-	"Address": "258 WEST   88 STREET",
-	"CD": "107",
-	"BLOCK": "01235",
-	"LOT": "00057",
-	"LAT": 40.78969,
-	"LONG": -73.97631,
-	"BOROUGH": "Manhattan"
- },
- {
 	"BIN": "1033223",
 	"Address": "260 WEST   88 STREET",
 	"CD": "107",
@@ -4867,16 +4847,6 @@
 	"LOT": "00066",
 	"LAT": 40.76376,
 	"LONG": -73.97659,
-	"BOROUGH": "Manhattan"
- },
- {
-	"BIN": "1035066",
-	"Address": "37 WEST   57 STREET",
-	"CD": "105",
-	"BLOCK": "01273",
-	"LOT": "00012",
-	"LAT": 40.7641,
-	"LONG": -73.97594,
 	"BOROUGH": "Manhattan"
  },
  {
@@ -7367,6 +7337,16 @@
 	"LOT": "00072",
 	"LAT": 40.77859,
 	"LONG": -73.96217,
+	"BOROUGH": "Manhattan"
+ },
+ {
+	"BIN": "1046746",
+	"Address": "15 EAST   82 STREET",
+	"CD": "108",
+	"BLOCK": "01494",
+	"LOT": "07501",
+	"LAT": 40.77868,
+	"LONG": -73.96107,
 	"BOROUGH": "Manhattan"
  },
  {
@@ -14590,16 +14570,6 @@
 	"BOROUGH": "Bronx"
  },
  {
-	"BIN": "2011880",
-	"Address": "2165 ARTHUR AVENUE",
-	"CD": "206",
-	"BLOCK": "03063",
-	"LOT": "00146",
-	"LAT": 40.8515,
-	"LONG": -73.89088,
-	"BOROUGH": "Bronx"
- },
- {
 	"BIN": "2011985",
 	"Address": "623 EAST  178 STREET",
 	"CD": "206",
@@ -15507,6 +15477,16 @@
 	"LOT": "00001",
 	"LAT": 40.83299,
 	"LONG": -73.86803,
+	"BOROUGH": "Bronx"
+ },
+ {
+	"BIN": "2027991",
+	"Address": "1327 LELAND AVENUE",
+	"CD": "209",
+	"BLOCK": "03879",
+	"LOT": "00041",
+	"LAT": 40.83349,
+	"LONG": -73.8641,
 	"BOROUGH": "Bronx"
  },
  {
@@ -16767,6 +16747,16 @@
 	"LOT": "00049",
 	"LAT": 40.82822,
 	"LONG": -73.89354,
+	"BOROUGH": "Bronx"
+ },
+ {
+	"BIN": "2090437",
+	"Address": "1035 LONGWOOD AVENUE",
+	"CD": "202",
+	"BLOCK": "02732",
+	"LOT": "00001",
+	"LAT": 40.8165,
+	"LONG": -73.89529,
 	"BOROUGH": "Bronx"
  },
  {
@@ -19651,7 +19641,7 @@
  },
  {
 	"BIN": "2131315",
-	"Address": "132 BROWN PLACE",
+	"Address": "132 Brown Place",
 	"CD": "201",
 	"BLOCK": "02261",
 	"LOT": "00020",
@@ -20507,16 +20497,6 @@
 	"LOT": "00335",
 	"LAT": 40.88064,
 	"LONG": -73.83291,
-	"BOROUGH": "Bronx"
- },
- {
-	"BIN": "2824287",
-	"Address": "529 ST ANNS AVENUE",
-	"CD": "201",
-	"BLOCK": "02275",
-	"LOT": "00026",
-	"LAT": 40.81401,
-	"LONG": -73.91346,
 	"BOROUGH": "Bronx"
  },
  {
@@ -30850,6 +30830,16 @@
 	"BOROUGH": "Brooklyn"
  },
  {
+	"BIN": "3172030",
+	"Address": "1237 EAST   10 STREET",
+	"CD": "312",
+	"BLOCK": "06546",
+	"LOT": "00072",
+	"LAT": 40.61895,
+	"LONG": -73.9648,
+	"BOROUGH": "Brooklyn"
+ },
+ {
 	"BIN": "3172035",
 	"Address": "1221 EAST   10 STREET",
 	"CD": "312",
@@ -31560,6 +31550,16 @@
 	"BOROUGH": "Brooklyn"
  },
  {
+	"BIN": "3187491",
+	"Address": "2555 WEST   16 STREET",
+	"CD": "313",
+	"BLOCK": "06919",
+	"LOT": "00127",
+	"LAT": 40.58537,
+	"LONG": -73.98479,
+	"BOROUGH": "Brooklyn"
+ },
+ {
 	"BIN": "3187688",
 	"Address": "2616 CROPSEY AVENUE",
 	"CD": "313",
@@ -32097,16 +32097,6 @@
 	"LOT": "00037",
 	"LAT": 40.59258,
 	"LONG": -73.97363,
-	"BOROUGH": "Brooklyn"
- },
- {
-	"BIN": "3193824",
-	"Address": "2300 EAST    3 STREET",
-	"CD": "315",
-	"BLOCK": "07154",
-	"LOT": "00030",
-	"LAT": 40.59391,
-	"LONG": -73.96832,
 	"BOROUGH": "Brooklyn"
  },
  {
@@ -36000,6 +35990,26 @@
 	"BOROUGH": "Brooklyn"
  },
  {
+	"BIN": "3345404",
+	"Address": "13 DWIGHT STREET",
+	"CD": "306",
+	"BLOCK": "00524",
+	"LOT": "00010",
+	"LAT": 40.67816,
+	"LONG": -74.00625,
+	"BOROUGH": "Brooklyn"
+ },
+ {
+	"BIN": "3345405",
+	"Address": "17 DWIGHT STREET",
+	"CD": "306",
+	"BLOCK": "00524",
+	"LOT": "00010",
+	"LAT": 40.67816,
+	"LONG": -74.00625,
+	"BOROUGH": "Brooklyn"
+ },
+ {
 	"BIN": "3346308",
 	"Address": "1201 NEPTUNE AVENUE",
 	"CD": "313",
@@ -36867,6 +36877,26 @@
 	"LOT": "00001",
 	"LAT": 40.67794,
 	"LONG": -74.00642,
+	"BOROUGH": "Brooklyn"
+ },
+ {
+	"BIN": "3400615",
+	"Address": "19 DWIGHT STREET",
+	"CD": "306",
+	"BLOCK": "00524",
+	"LOT": "00010",
+	"LAT": 40.67816,
+	"LONG": -74.00625,
+	"BOROUGH": "Brooklyn"
+ },
+ {
+	"BIN": "3400616",
+	"Address": "15 DWIGHT STREET",
+	"CD": "306",
+	"BLOCK": "00524",
+	"LOT": "00010",
+	"LAT": 40.67816,
+	"LONG": -74.00625,
 	"BOROUGH": "Brooklyn"
  },
  {
@@ -38477,16 +38507,6 @@
 	"LOT": "00029",
 	"LAT": 40.66547,
 	"LONG": -73.88101,
-	"BOROUGH": "Brooklyn"
- },
- {
-	"BIN": "3429815",
-	"Address": "199 34 STREET",
-	"CD": "307",
-	"BLOCK": "00685",
-	"LOT": "00065",
-	"LAT": 40.65522,
-	"LONG": -74.00246,
 	"BOROUGH": "Brooklyn"
  },
  {
@@ -40557,6 +40577,16 @@
 	"LOT": "00040",
 	"LAT": 40.68043,
 	"LONG": -73.94358,
+	"BOROUGH": "Brooklyn"
+ },
+ {
+	"BIN": "3430597",
+	"Address": "25 MARCUS GARVEY AVENUE",
+	"CD": "303",
+	"BLOCK": "01579",
+	"LOT": "00003",
+	"LAT": 40.69893,
+	"LONG": -73.94092,
 	"BOROUGH": "Brooklyn"
  },
  {
@@ -43000,16 +43030,6 @@
 	"BOROUGH": "Queens"
  },
  {
-	"BIN": "4037958",
-	"Address": "42-61 78 STREET",
-	"CD": "404",
-	"BLOCK": "01524",
-	"LOT": "00065",
-	"LAT": 40.74192,
-	"LONG": -73.88649,
-	"BOROUGH": "Queens"
- },
- {
 	"BIN": "4038009",
 	"Address": "42-25 79 STREET",
 	"CD": "404",
@@ -43530,6 +43550,16 @@
 	"BOROUGH": "Queens"
  },
  {
+	"BIN": "4052452",
+	"Address": "68-65 110 STREET",
+	"CD": "406",
+	"BLOCK": "02228",
+	"LOT": "00005",
+	"LAT": 40.72598,
+	"LONG": -73.84312,
+	"BOROUGH": "Queens"
+ },
+ {
 	"BIN": "4052455",
 	"Address": "110-26 68 DRIVE",
 	"CD": "406",
@@ -43657,16 +43687,6 @@
 	"LOT": "00018",
 	"LAT": 40.72789,
 	"LONG": -73.90376,
-	"BOROUGH": "Queens"
- },
- {
-	"BIN": "4055019",
-	"Address": "52-75 65 PLACE",
-	"CD": "405",
-	"BLOCK": "02382",
-	"LOT": "00001",
-	"LAT": 40.73163,
-	"LONG": -73.89982,
 	"BOROUGH": "Queens"
  },
  {
@@ -51600,6 +51620,16 @@
 	"BOROUGH": "Queens"
  },
  {
+	"BIN": "4247863",
+	"Address": "107-26 ROCKAWAY BOULEVARD",
+	"CD": "410",
+	"BLOCK": "11482",
+	"LOT": "00041",
+	"LAT": 40.67796,
+	"LONG": -73.83144,
+	"BOROUGH": "Queens"
+ },
+ {
 	"BIN": "4248190",
 	"Address": "97-29 134 ROAD",
 	"CD": "410",
@@ -56140,16 +56170,6 @@
 	"BOROUGH": "Queens"
  },
  {
-	"BIN": "4615829",
-	"Address": "193-19 CLOVER HILL ROAD",
-	"CD": "408",
-	"BLOCK": "10509",
-	"LOT": "00158",
-	"LAT": 40.71883,
-	"LONG": -73.76936,
-	"BOROUGH": "Queens"
- },
- {
 	"BIN": "4615833",
 	"Address": "191-49 FOOTHILL AVENUE",
 	"CD": "408",
@@ -56377,16 +56397,6 @@
 	"LOT": "00005",
 	"LAT": 40.69493,
 	"LONG": -73.8054,
-	"BOROUGH": "Queens"
- },
- {
-	"BIN": "4621087",
-	"Address": "57-64 75 STREET",
-	"CD": "405",
-	"BLOCK": "02813",
-	"LOT": "00080",
-	"LAT": 40.72681,
-	"LONG": -73.88635,
 	"BOROUGH": "Queens"
  },
  {
@@ -56897,16 +56907,6 @@
 	"LOT": "07501",
 	"LAT": 40.75668,
 	"LONG": -73.84146,
-	"BOROUGH": "Queens"
- },
- {
-	"BIN": "4624495",
-	"Address": "57-62 75 STREET",
-	"CD": "405",
-	"BLOCK": "02813",
-	"LOT": "00079",
-	"LAT": 40.72689,
-	"LONG": -73.88635,
 	"BOROUGH": "Queens"
  },
  {
@@ -61790,6 +61790,16 @@
 	"BOROUGH": "Staten Island"
  },
  {
+	"BIN": "5022394",
+	"Address": "85 CIRCLE ROAD",
+	"CD": "502",
+	"BLOCK": "00866",
+	"LOT": "00501",
+	"LAT": 40.59701,
+	"LONG": -74.10619,
+	"BOROUGH": "Staten Island"
+ },
+ {
 	"BIN": "5022698",
 	"Address": "255 BENEDICT ROAD",
 	"CD": "502",
@@ -63010,16 +63020,6 @@
 	"BOROUGH": "Staten Island"
  },
  {
-	"BIN": "5062406",
-	"Address": "69 GIBSON AVENUE",
-	"CD": "503",
-	"BLOCK": "04613",
-	"LOT": "00104",
-	"LAT": 40.55665,
-	"LONG": -74.15001,
-	"BOROUGH": "Staten Island"
- },
- {
 	"BIN": "5062636",
 	"Address": "51 SHAFTER AVENUE",
 	"CD": "503",
@@ -63387,6 +63387,16 @@
 	"LOT": "00012",
 	"LAT": 40.53082,
 	"LONG": -74.19176,
+	"BOROUGH": "Staten Island"
+ },
+ {
+	"BIN": "5082611",
+	"Address": "21 ANDROVETTE AVENUE",
+	"CD": "503",
+	"BLOCK": "06586",
+	"LOT": "00009",
+	"LAT": 40.53076,
+	"LONG": -74.19241,
 	"BOROUGH": "Staten Island"
  },
  {
@@ -64007,6 +64017,16 @@
 	"LOT": "00011",
 	"LAT": 40.54542,
 	"LONG": -74.15526,
+	"BOROUGH": "Staten Island"
+ },
+ {
+	"BIN": "5137405",
+	"Address": "186GAR MAINE AVENUE",
+	"CD": "501",
+	"BLOCK": "00376",
+	"LOT": "00091",
+	"LAT": 40.62029,
+	"LONG": -74.13012,
 	"BOROUGH": "Staten Island"
  },
  {
@@ -66297,16 +66317,6 @@
 	"LOT": "00070",
 	"LAT": 40.62946,
 	"LONG": -74.15577,
-	"BOROUGH": "Staten Island"
- },
- {
-	"BIN": "5177064",
-	"Address": "65 GIBSON AVENUE",
-	"CD": "503",
-	"BLOCK": "04613",
-	"LOT": "00107",
-	"LAT": 40.55637,
-	"LONG": -74.15015,
 	"BOROUGH": "Staten Island"
  },
  {
